@@ -41,7 +41,7 @@ export function Navbar() {
               Makai's Holidays
             </div>
             <div className={`text-[11px] uppercase tracking-widest ${scrolled ? "text-muted-foreground" : "text-white/80"}`}>
-              Solapur • Since 2025
+              Solapur
             </div>
           </div>
         </Link>
