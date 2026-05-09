@@ -1,26 +1,38 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Hero } from "@/components/site/Hero";
+import { InquiryForm } from "@/components/site/InquiryForm";
+import { PopularDestinations } from "@/components/site/PopularDestinations";
+import { PackagesGrid } from "@/components/site/PackagesGrid";
+import { WhyChooseUs } from "@/components/site/WhyChooseUs";
+import { VehicleRental } from "@/components/site/VehicleRental";
+import { Testimonials } from "@/components/site/Testimonials";
+import { Gallery } from "@/components/site/Gallery";
+import { CtaBand } from "@/components/site/CtaBand";
+import { FAQ } from "@/components/site/FAQ";
 
 export const Route = createFileRoute("/")({
-  component: Index,
+  head: () => ({
+    meta: [
+      { title: "Makai's Holidays — Best Travel Agency in Solapur | Tour Packages" },
+      { name: "description", content: "Plan domestic & international holidays from Solapur with Makai's Holidays. Honeymoon, family, religious, group & customized tour packages with trusted service." },
+    ],
+  }),
+  component: Home,
 });
 
-// IMPORTANT: Replace this placeholder. For sites with multiple pages (About, Services, Contact, etc.),
-// create separate route files (about.tsx, services.tsx, contact.tsx) — don't put all pages in this file.
-function PlaceholderIndex() {
+function Home() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <>
+      <Hero />
+      <InquiryForm />
+      <PopularDestinations limit={6} />
+      <PackagesGrid limit={6} />
+      <WhyChooseUs />
+      <VehicleRental />
+      <Testimonials />
+      <Gallery />
+      <CtaBand />
+      <FAQ />
+    </>
   );
-}
-
-function Index() {
-  return <PlaceholderIndex />;
 }
