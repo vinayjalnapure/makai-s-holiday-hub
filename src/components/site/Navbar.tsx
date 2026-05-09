@@ -31,7 +31,7 @@ export function Navbar() {
           : "bg-transparent"
       }`}
     >
-      <div className="container mx-auto px-4 lg:px-8 flex items-center justify-between h-18 py-3">
+      <div className="container mx-auto px-4 lg:px-8 flex items-center justify-between h-20 py-3">
         <Link to="/" className="flex items-center gap-3 group">
           <div className="w-11 h-11 rounded-xl overflow-hidden ring-2 ring-gold/40 shadow-soft">
             <img src={logo} alt="Makai's Holidays logo" className="w-full h-full object-cover" />
