@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Phone, Mail, MapPin, Clock, Facebook, Instagram, Youtube } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, Facebook, Instagram } from "lucide-react";
 import logo from "@/assets/logo.jpg";
 import { SITE } from "@/lib/site";
 
@@ -21,8 +21,11 @@ export function Footer() {
             A trusted Solapur-based travel company crafting personalized domestic & international journeys, honeymoon getaways, religious tours and group adventures.
           </p>
           <div className="flex gap-3">
-            {[Facebook, Instagram, Youtube].map((Icon, i) => (
-              <a key={i} href="#" aria-label="social" className="w-10 h-10 rounded-full bg-white/10 hover:bg-gold hover:text-gold-foreground grid place-items-center transition-colors">
+            {[
+              { Icon: Facebook, href: "https://www.facebook.com/makais.holidays", label: "Facebook" },
+              { Icon: Instagram, href: "https://www.instagram.com/makais.holidays", label: "Instagram" },
+            ].map(({ Icon, href, label }) => (
+              <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="w-10 h-10 rounded-full bg-white/10 hover:bg-gold hover:text-gold-foreground grid place-items-center transition-colors">
                 <Icon className="w-4 h-4" />
               </a>
             ))}
