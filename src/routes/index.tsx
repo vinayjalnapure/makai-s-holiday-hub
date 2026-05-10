@@ -9,6 +9,7 @@ import { Testimonials } from "@/components/site/Testimonials";
 import { Gallery } from "@/components/site/Gallery";
 import { CtaBand } from "@/components/site/CtaBand";
 import { FAQ } from "@/components/site/FAQ";
+import { VisitUs } from "@/components/site/VisitUs";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -31,8 +32,9 @@ function Home() {
       <Testimonials />
       <Gallery />
       <InquiryForm />
-      <CtaBand />
       <FAQ />
+      <VisitUs />
+      <CtaBand />
     </>
   );
 }

@@ -9,5 +9,6 @@ export const SITE = {
   address: "Shri Navdurga Mata Mandir, 78/2, near Chatla Saree Center, Bhavani Peth, Solapur, Maharashtra 413002",
   hours: "Open Daily • 10:00 AM – 8:00 PM",
   established: 2025,
-  mapsEmbed: "https://www.google.com/maps?q=Bhavani+Peth+Solapur+Maharashtra+413002&output=embed",
+  mapsEmbed: "https://www.google.com/maps?q=Shri+Navdurga+Mata+Mandir+Bhavani+Peth+Solapur+Maharashtra+413002&output=embed",
+  mapsLink: "https://maps.app.goo.gl/ayQagtzTKrWCyxHr9",
 };
