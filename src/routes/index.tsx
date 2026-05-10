@@ -24,13 +24,13 @@ function Home() {
   return (
     <>
       <Hero />
-      <InquiryForm />
       <PopularDestinations limit={6} />
       <PackagesGrid limit={6} />
       <WhyChooseUs />
       <VehicleRental />
       <Testimonials />
       <Gallery />
+      <InquiryForm />
       <CtaBand />
       <FAQ />
     </>

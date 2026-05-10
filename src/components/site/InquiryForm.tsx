@@ -34,7 +34,7 @@ export function InquiryForm({ id = "inquiry" }: { id?: string }) {
   const inputCls = "w-full pl-11 pr-4 h-12 rounded-xl bg-background border border-border focus:border-primary focus:ring-2 focus:ring-primary/15 outline-none text-sm transition";
 
   return (
-    <section id={id} className="relative -mt-20 z-20 container mx-auto px-4 lg:px-8">
+    <section id={id} className="relative z-20 container mx-auto px-4 lg:px-8 py-16">
       <form
         onSubmit={onSubmit}
         className="bg-card rounded-3xl shadow-elegant border border-border/60 p-6 md:p-8 grid lg:grid-cols-12 gap-4"
