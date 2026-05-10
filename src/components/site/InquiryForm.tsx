@@ -2,6 +2,17 @@ import { useState } from "react";
 import { Send, MessageCircle, MapPin, Calendar, Users, Wallet, Compass } from "lucide-react";
 import { SITE } from "@/lib/site";
 
+const inputCls = "w-full pl-11 pr-4 h-12 rounded-xl bg-background border border-border focus:border-primary focus:ring-2 focus:ring-primary/15 outline-none text-sm transition";
+
+function Field({ icon: Icon, children }: { icon: React.ElementType; children: React.ReactNode }) {
+  return (
+    <div className="relative">
+      <Icon className="w-4 h-4 absolute left-4 top-1/2 -translate-y-1/2 text-primary/60 pointer-events-none z-10" />
+      {children}
+    </div>
+  );
+}
+
 export function InquiryForm({ id = "inquiry" }: { id?: string }) {
   const [form, setForm] = useState({
     destination: "",
@@ -23,15 +34,6 @@ export function InquiryForm({ id = "inquiry" }: { id?: string }) {
     e.preventDefault();
     window.open(`https://wa.me/${SITE.whatsapp}?text=${buildMsg()}`, "_blank");
   };
-
-  const Field = ({ icon: Icon, children }: { icon: React.ElementType; children: React.ReactNode }) => (
-    <div className="relative">
-      <Icon className="w-4 h-4 absolute left-4 top-1/2 -translate-y-1/2 text-primary/60 pointer-events-none" />
-      {children}
-    </div>
-  );
-
-  const inputCls = "w-full pl-11 pr-4 h-12 rounded-xl bg-background border border-border focus:border-primary focus:ring-2 focus:ring-primary/15 outline-none text-sm transition";
 
   return (
     <section id={id} className="relative z-20 container mx-auto px-4 lg:px-8 py-16">
