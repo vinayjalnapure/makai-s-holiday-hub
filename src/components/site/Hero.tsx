@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, ChevronDown, Star, ShieldCheck, Heart } from "lucide-react";
+import { ArrowRight, ChevronDown, Star, ShieldCheck, Heart, Phone } from "lucide-react";
 import hero from "@/assets/hero.jpg";
 import { SITE } from "@/lib/site";
 
@@ -35,6 +35,9 @@ export function Hero() {
           </a>
           <a href={SITE.whatsappHref} target="_blank" rel="noopener" className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[oklch(0.66_0.18_152)] text-white font-semibold hover:scale-[1.04] transition-transform">
             WhatsApp Inquiry
+          </a>
+          <a href={SITE.phoneHref} className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white text-primary font-semibold hover:scale-[1.04] transition-transform shadow-elegant">
+            <Phone className="w-4 h-4" /> Call Now
           </a>
         </div>
 
