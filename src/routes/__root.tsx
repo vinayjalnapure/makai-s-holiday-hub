@@ -79,9 +79,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "description", content: "Domestic & international tour packages from Solapur. Honeymoon, family, religious & customized trips by Makai's Holidays." },
       { name: "author", content: "Makai's Holidays" },
       { property: "og:title", content: "Makai's Holidays — Best Travel Agency in Solapur" },
-      { property: "og:description", content: "Customized tour packages, honeymoon getaways and group tours from Solapur, Maharashtra." },
+      { property: "og:description", content: "Domestic & international tour packages from Solapur. Honeymoon, family, religious & customized trips by Makai's Holidays." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Makai's Holidays — Best Travel Agency in Solapur" },
+      { name: "twitter:description", content: "Domestic & international tour packages from Solapur. Honeymoon, family, religious & customized trips by Makai's Holidays." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/f4861fc8-3b69-4ff6-8dcd-cbc5b111a763/id-preview-e9fbcdc6--cf4ac43c-25d4-4d19-a5c8-ee10b52493b2.lovable.app-1778428340820.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/f4861fc8-3b69-4ff6-8dcd-cbc5b111a763/id-preview-e9fbcdc6--cf4ac43c-25d4-4d19-a5c8-ee10b52493b2.lovable.app-1778428340820.png" },
     ],
     links: [
       {
