@@ -1,63 +1,80 @@
-import { Link } from "@tanstack/react-router";
-import { ArrowRight, ChevronDown, Star, ShieldCheck, Heart, Phone } from "lucide-react";
-import hero from "@/assets/hero.jpg";
+import { ArrowRight, Phone } from "lucide-react";
+import thailand from "@/assets/thailand-beach.jpg";
+import maldives from "@/assets/dest-maldives.jpg";
+import europe from "@/assets/dest-europe.jpg";
 import { SITE } from "@/lib/site";
 
 export function Hero() {
   return (
-    <section className="relative min-h-[100svh] flex items-center justify-center overflow-hidden">
-      <img src={hero} alt="Tropical paradise" className="absolute inset-0 w-full h-full object-cover scale-105" />
-      <div className="absolute inset-0 bg-hero-gradient" />
-      <div className="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-primary/30" />
-
-      <div className="relative container mx-auto px-4 lg:px-8 pt-28 pb-20 text-center text-white">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur border border-white/20 mb-6 animate-fade-in-up">
-          <Star className="w-3.5 h-3.5 text-gold fill-gold" />
-          <span className="text-xs font-medium tracking-wide">Trusted Travel Agency • Solapur, Maharashtra</span>
-        </div>
-
-        <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-[1.05] mb-6 animate-fade-in-up [animation-delay:80ms]">
-          Explore The World With <br />
-          <span className="text-gradient-gold">Makai's Holidays</span>
-        </h1>
-
-        <p className="max-w-2xl mx-auto text-lg md:text-xl text-white/85 mb-10 animate-fade-in-up [animation-delay:160ms]">
-          Customized domestic & international tour packages, honeymoon getaways and group journeys —
-          crafted with care, delivered with trust.
-        </p>
-
-        <div className="flex flex-wrap justify-center gap-3 md:gap-4 animate-fade-in-up [animation-delay:240ms]">
-          <Link to="/packages" className="group inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gold-gradient text-gold-foreground font-semibold shadow-gold hover:scale-[1.04] transition-transform">
-            Explore Packages <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-          </Link>
-          <a href="#inquiry" className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white/15 backdrop-blur border border-white/30 text-white font-semibold hover:bg-white/25 transition">
-            Plan My Trip
-          </a>
-          <a href={SITE.whatsappHref} target="_blank" rel="noopener" className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[oklch(0.66_0.18_152)] text-white font-semibold hover:scale-[1.04] transition-transform">
-            WhatsApp Inquiry
-          </a>
-          <a href={SITE.phoneHref} className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white text-primary font-semibold hover:scale-[1.04] transition-transform shadow-elegant">
-            <Phone className="w-4 h-4" /> Call Now
-          </a>
-        </div>
-
-        <div className="mt-14 grid grid-cols-3 gap-2 md:gap-6 max-w-2xl mx-auto animate-fade-in-up [animation-delay:340ms]">
-          {[
-            { icon: ShieldCheck, label: "100% Trusted" },
-            { icon: Heart, label: "Personalized Care" },
-            { icon: Star, label: "5★ Rated Service" },
-          ].map(({ icon: Icon, label }) => (
-            <div key={label} className="flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl bg-white/10 backdrop-blur border border-white/15 text-xs md:text-sm">
-              <Icon className="w-4 h-4 text-gold" />
-              <span className="font-medium">{label}</span>
+    <section className="relative px-4 md:px-6 py-16 md:py-24">
+      <div className="container mx-auto max-w-7xl">
+        <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          {/* Left: Copy */}
+          <div className="lg:col-span-6 space-y-8 relative z-10">
+            <div className="inline-flex items-center gap-2 px-3 py-1 bg-primary/5 border border-primary/10 rounded-full text-primary text-xs font-bold uppercase tracking-widest">
+              <span className="w-2 h-2 rounded-full bg-gold" />
+              Solapur's Premier Travel Agency
             </div>
-          ))}
+
+            <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-extrabold leading-[0.9] tracking-tight text-primary">
+              Beyond the{" "}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-gold">
+                Ordinary.
+              </span>
+            </h1>
+
+            <p className="text-lg text-primary/80 max-w-lg leading-relaxed">
+              Makai's Holidays is your own passport to unforgettable journeys. From the vibrant streets of Bangkok to the serene beaches of Thailand, we curate luxury with precision.
+            </p>
+
+            <div className="flex flex-wrap gap-4 items-center">
+              <a
+                href="#packages"
+                className="bg-primary text-primary-foreground px-7 py-4 rounded-xl font-bold inline-flex items-center gap-2 hover:-translate-y-0.5 transition-transform shadow-elegant"
+              >
+                Explore Packages
+                <ArrowRight className="w-5 h-5" />
+              </a>
+              <a
+                href={SITE.phoneHref}
+                className="inline-flex items-center gap-2 border-2 border-primary/15 text-primary px-6 py-4 rounded-xl font-bold hover:bg-primary/5 transition"
+              >
+                <Phone className="w-4 h-4" /> Call Now
+              </a>
+            </div>
+
+            <div className="flex items-center gap-3 pt-2">
+              <div className="flex -space-x-3">
+                <div className="w-10 h-10 rounded-full border-2 border-background bg-primary/15" />
+                <div className="w-10 h-10 rounded-full border-2 border-background bg-gold/30" />
+                <div className="w-10 h-10 rounded-full border-2 border-background bg-primary/25" />
+              </div>
+              <span className="text-sm font-semibold text-primary/80">500+ Happy Travelers</span>
+            </div>
+          </div>
+
+          {/* Right: Image collage */}
+          <div className="lg:col-span-6 grid grid-cols-2 gap-4 relative">
+            <div className="space-y-4 pt-12">
+              <div className="aspect-[3/4] rounded-3xl overflow-hidden shadow-elegant -rotate-2 hover:rotate-0 transition-transform duration-700">
+                <img src={thailand} alt="Thailand longtail boat" className="w-full h-full object-cover" />
+              </div>
+              <div className="bg-gold p-6 rounded-3xl text-gold-foreground shadow-gold">
+                <h4 className="font-display font-extrabold text-3xl tracking-tighter">150+</h4>
+                <p className="text-sm font-medium mt-1">Global Destinations</p>
+              </div>
+            </div>
+            <div className="space-y-4">
+              <div className="aspect-[4/5] rounded-3xl overflow-hidden shadow-elegant rotate-2 hover:rotate-0 transition-transform duration-700">
+                <img src={maldives} alt="Maldives resort" className="w-full h-full object-cover" />
+              </div>
+              <div className="aspect-square rounded-3xl overflow-hidden shadow-elegant">
+                <img src={europe} alt="European street" className="w-full h-full object-cover" />
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-
-      <a href="#inquiry" className="absolute bottom-6 left-1/2 -translate-x-1/2 text-white/80 animate-float" aria-label="Scroll">
-        <ChevronDown className="w-7 h-7" />
-      </a>
     </section>
   );
 }
