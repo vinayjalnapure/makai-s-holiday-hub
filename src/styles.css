@@ -35,8 +35,8 @@
   --color-ring: var(--ring);
   --color-whatsapp: var(--whatsapp);
 
-  --font-display: "Playfair Display", "Georgia", serif;
-  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Syne", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
 
   --shadow-elegant: 0 20px 60px -15px color-mix(in oklab, var(--primary) 35%, transparent);
   --shadow-soft: 0 8px 30px -10px color-mix(in oklab, var(--primary) 18%, transparent);
