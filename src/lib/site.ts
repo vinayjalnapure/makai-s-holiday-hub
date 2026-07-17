@@ -1,6 +1,6 @@
 export const SITE = {
   name: "Makai's Holidays",
-  tagline: "Explore The World With Makai's Holidays",
+  tagline: "Your own passport to unforgettable journeys across dream destinations.",
   phone: "+91 70834 80202",
   phoneHref: "tel:+917083480202",
   whatsapp: "917083480202",
@@ -8,7 +8,8 @@ export const SITE = {
   email: "info@makaisholidays.com",
   address: "Shri Navdurga Mata Mandir, 78/2, near Chatla Saree Center, Bhavani Peth, Solapur, Maharashtra 413002",
   hours: "Open Daily • 10:00 AM – 8:00 PM",
-  established: 2025,
+  established: 2018,
   mapsEmbed: "https://www.google.com/maps?q=Shri+Navdurga+Mata+Mandir+Bhavani+Peth+Solapur+Maharashtra+413002&output=embed",
   mapsLink: "https://maps.app.goo.gl/ayQagtzTKrWCyxHr9",
 };
+
