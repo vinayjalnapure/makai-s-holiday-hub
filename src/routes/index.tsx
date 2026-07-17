@@ -25,8 +25,10 @@ function Home() {
   return (
     <>
       <Hero />
-      <PopularDestinations limit={6} />
-      <PackagesGrid limit={6} />
+      <PopularDestinations />
+      <div id="packages">
+        <PackagesGrid limit={6} />
+      </div>
       <WhyChooseUs />
       <VehicleRental />
       <Testimonials />
@@ -38,3 +40,4 @@ function Home() {
     </>
   );
 }
+
