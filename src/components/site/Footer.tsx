@@ -67,9 +67,14 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="container mx-auto px-4 lg:px-8 mt-12 pt-6 border-t border-white/10 text-xs text-primary-foreground/60 flex flex-col md:flex-row justify-between gap-2">
+      <div className="container mx-auto px-4 lg:px-8 mt-12 pt-6 border-t border-white/10 text-xs text-primary-foreground/60 flex flex-col md:flex-row justify-between gap-2 items-center">
         <div>© {new Date().getFullYear()} Makai's Holidays. All rights reserved.</div>
-        <div>Best Travel Agency in Solapur • Domestic & International Tour Packages</div>
+        <div className="flex items-center gap-4">
+          <span>Best Travel Agency in Solapur • Domestic & International Tour Packages</span>
+          <Link to="/admin" aria-label="Owner login" className="w-7 h-7 rounded-full bg-white/10 hover:bg-gold hover:text-gold-foreground grid place-items-center transition-colors">
+            <Lock className="w-3 h-3" />
+          </Link>
+        </div>
       </div>
     </footer>
   );
