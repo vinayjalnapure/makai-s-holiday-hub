@@ -3,6 +3,8 @@ import { Hero } from "@/components/site/Hero";
 import { InquiryForm } from "@/components/site/InquiryForm";
 import { PopularDestinations } from "@/components/site/PopularDestinations";
 import { PackagesGrid } from "@/components/site/PackagesGrid";
+import { OwnerPackages } from "@/components/site/OwnerPackages";
+import { Offers } from "@/components/site/Offers";
 import { WhyChooseUs } from "@/components/site/WhyChooseUs";
 import { VehicleRental } from "@/components/site/VehicleRental";
 import { Testimonials } from "@/components/site/Testimonials";
@@ -26,6 +28,8 @@ function Home() {
       <Hero />
       <PopularDestinations limit={6} />
       <PackagesGrid limit={6} />
+      <OwnerPackages />
+      <Offers />
       <WhyChooseUs />
       <VehicleRental />
       <Testimonials />
