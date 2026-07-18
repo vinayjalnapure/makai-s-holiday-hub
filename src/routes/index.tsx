@@ -28,6 +28,8 @@ function Home() {
       <Hero />
       <PopularDestinations limit={6} />
       <PackagesGrid limit={6} />
+      <OwnerPackages />
+      <Offers />
       <WhyChooseUs />
       <VehicleRental />
       <Testimonials />
