@@ -9,7 +9,6 @@ import { Testimonials } from "@/components/site/Testimonials";
 import { Gallery } from "@/components/site/Gallery";
 import { CtaBand } from "@/components/site/CtaBand";
 import { FAQ } from "@/components/site/FAQ";
-import { VisitUs } from "@/components/site/VisitUs";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -25,19 +24,15 @@ function Home() {
   return (
     <>
       <Hero />
-      <PopularDestinations />
-      <div id="packages">
-        <PackagesGrid limit={6} />
-      </div>
+      <PopularDestinations limit={6} />
+      <PackagesGrid limit={6} />
       <WhyChooseUs />
       <VehicleRental />
       <Testimonials />
       <Gallery />
       <InquiryForm />
-      <FAQ />
-      <VisitUs />
       <CtaBand />
+      <FAQ />
     </>
   );
 }
-

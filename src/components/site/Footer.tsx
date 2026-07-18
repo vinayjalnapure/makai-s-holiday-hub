@@ -1,102 +1,75 @@
-import { Facebook, Instagram, MapPin, Phone, Mail } from "lucide-react";
+import { Link } from "@tanstack/react-router";
+import { Phone, Mail, MapPin, Clock, Facebook, Instagram } from "lucide-react";
+import logo from "@/assets/logo.jpg";
 import { SITE } from "@/lib/site";
 
 export function Footer() {
   return (
-    <footer className="px-4 md:px-6 py-16 bg-primary text-white mt-24">
-      <div className="container mx-auto max-w-7xl grid md:grid-cols-3 gap-12 items-start">
-        {/* Brand */}
-        <div className="space-y-6">
-          <div className="flex items-center gap-2">
-            <div className="bg-gold p-1.5 rounded-sm">
-              <div className="border border-primary px-2 py-0.5">
-                <span className="font-display font-extrabold text-xl tracking-tighter text-primary">MAKAI'S</span>
-              </div>
+    <footer className="bg-primary text-primary-foreground pt-20 pb-8 mt-24">
+      <div className="container mx-auto px-4 lg:px-8 grid lg:grid-cols-12 gap-10">
+        <div className="lg:col-span-4">
+          <div className="flex items-center gap-3 mb-5">
+            <div className="w-12 h-12 rounded-xl overflow-hidden ring-2 ring-gold/50">
+              <img src={logo} alt="Makai's Holidays" className="w-full h-full object-cover" />
             </div>
-            <span className="text-gold text-xs tracking-[0.3em] font-semibold uppercase">Holidays</span>
+            <div>
+              <div className="font-display text-xl font-bold">Makai's Holidays</div>
+              <div className="text-xs uppercase tracking-widest text-gold">Travel With Trust</div>
+            </div>
           </div>
-          <p className="text-white/60 text-sm leading-relaxed">
-            Expert travel consultants based in Solapur, dedicated to making your vacation dreams a reality with luxury and ease.
+          <p className="text-primary-foreground/75 text-sm leading-relaxed mb-6">
+            A trusted Solapur-based travel company crafting personalized domestic & international journeys, honeymoon getaways, religious tours and group adventures.
           </p>
-          <div className="flex gap-4">
-            <a
-              href="https://www.facebook.com/makais.holidays"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Facebook"
-              className="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center hover:bg-gold hover:text-gold-foreground transition-all"
-            >
-              <Facebook className="w-4 h-4" />
-            </a>
-            <a
-              href="https://www.instagram.com/makais.holidays"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Instagram"
-              className="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center hover:bg-gold hover:text-gold-foreground transition-all"
-            >
-              <Instagram className="w-4 h-4" />
-            </a>
+          <div className="flex gap-3">
+            {[
+              { Icon: Facebook, href: "https://www.facebook.com/makais.holidays", label: "Facebook" },
+              { Icon: Instagram, href: "https://www.instagram.com/makais.holidays", label: "Instagram" },
+            ].map(({ Icon, href, label }) => (
+              <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="w-10 h-10 rounded-full bg-white/10 hover:bg-gold hover:text-gold-foreground grid place-items-center transition-colors">
+                <Icon className="w-4 h-4" />
+              </a>
+            ))}
           </div>
         </div>
 
-        {/* HQ */}
-        <div className="space-y-6 md:border-l md:border-white/10 md:pl-12">
-          <h4 className="font-display text-xl font-bold text-gold">Our Headquarters</h4>
-          <div className="space-y-4">
-            <div className="flex items-start gap-4">
-              <div className="p-2 bg-white/5 rounded-lg">
-                <MapPin className="w-5 h-5 text-gold" />
-              </div>
-              <p className="text-sm">
-                <span className="block font-bold text-white">Bhavani Peth</span>
-                Solapur, Maharashtra 413002
-              </p>
-            </div>
-            <div className="flex items-start gap-4">
-              <div className="p-2 bg-white/5 rounded-lg">
-                <Phone className="w-5 h-5 text-gold" />
-              </div>
-              <p className="text-sm">
-                <a href={SITE.phoneHref} className="block font-bold text-white hover:text-gold">{SITE.phone}</a>
-                24/7 WhatsApp Support
-              </p>
-            </div>
-            <div className="flex items-start gap-4">
-              <div className="p-2 bg-white/5 rounded-lg">
-                <Mail className="w-5 h-5 text-gold" />
-              </div>
-              <p className="text-sm">
-                <a href={`mailto:${SITE.email}`} className="block font-bold text-white hover:text-gold">{SITE.email}</a>
-                Reach out anytime
-              </p>
-            </div>
-          </div>
+        <div className="lg:col-span-2">
+          <h4 className="font-display text-lg mb-4 text-gold">Quick Links</h4>
+          <ul className="space-y-2 text-sm text-primary-foreground/80">
+            <li><Link to="/" className="hover:text-gold">Home</Link></li>
+            <li><Link to="/packages" className="hover:text-gold">Packages</Link></li>
+            <li><Link to="/destinations" className="hover:text-gold">Destinations</Link></li>
+            <li><Link to="/about" className="hover:text-gold">About Us</Link></li>
+            <li><Link to="/contact" className="hover:text-gold">Contact</Link></li>
+          </ul>
         </div>
 
-        {/* Vehicle Rentals CTA */}
-        <div className="bg-primary-glow p-8 rounded-3xl space-y-4 border border-gold/20 shadow-elegant">
-          <h4 className="font-display text-xl font-bold">Vehicle Rentals</h4>
-          <p className="text-white/70 text-sm italic leading-relaxed">
-            Need a ride for your local journey? We offer premium vehicle rentals and airport transfers across Solapur and nearby cities.
-          </p>
-          <a
-            href={SITE.whatsappHref}
-            target="_blank"
-            rel="noopener"
-            className="block w-full text-center bg-gold text-gold-foreground py-3 rounded-xl font-bold hover:bg-[oklch(0.82_0.13_88)] transition-all"
-          >
-            Enquire Now
-          </a>
+        <div className="lg:col-span-3">
+          <h4 className="font-display text-lg mb-4 text-gold">Tour Categories</h4>
+          <ul className="space-y-2 text-sm text-primary-foreground/80">
+            <li>Domestic Tour Packages</li>
+            <li>International Tours</li>
+            <li>Honeymoon Getaways</li>
+            <li>Religious & Jyotirling Tours</li>
+            <li>Group & Family Tours</li>
+            <li>Customized Itineraries</li>
+            <li>Vehicle Rentals</li>
+          </ul>
+        </div>
+
+        <div className="lg:col-span-3">
+          <h4 className="font-display text-lg mb-4 text-gold">Reach Us</h4>
+          <ul className="space-y-3 text-sm text-primary-foreground/80">
+            <li className="flex gap-3"><MapPin className="w-4 h-4 mt-0.5 text-gold flex-shrink-0" /><span>{SITE.address}</span></li>
+            <li className="flex gap-3"><Phone className="w-4 h-4 mt-0.5 text-gold" /><a href={SITE.phoneHref} className="hover:text-gold">{SITE.phone}</a></li>
+            <li className="flex gap-3"><Mail className="w-4 h-4 mt-0.5 text-gold" /><a href={`mailto:${SITE.email}`} className="hover:text-gold">{SITE.email}</a></li>
+            <li className="flex gap-3"><Clock className="w-4 h-4 mt-0.5 text-gold" /><span>{SITE.hours}</span></li>
+          </ul>
         </div>
       </div>
 
-      <div className="container mx-auto max-w-7xl pt-12 mt-16 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-white/40 text-[10px] tracking-widest uppercase font-bold">
-        <span>© {new Date().getFullYear()} Makai's Holidays</span>
-        <div className="flex gap-6">
-          <span>Best Travel Agency in Solapur</span>
-          <span>Domestic & International Tours</span>
-        </div>
+      <div className="container mx-auto px-4 lg:px-8 mt-12 pt-6 border-t border-white/10 text-xs text-primary-foreground/60 flex flex-col md:flex-row justify-between gap-2">
+        <div>© {new Date().getFullYear()} Makai's Holidays. All rights reserved.</div>
+        <div>Best Travel Agency in Solapur • Domestic & International Tour Packages</div>
       </div>
     </footer>
   );
