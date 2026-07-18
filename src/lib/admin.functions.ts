@@ -134,8 +134,9 @@ export const saveOffer = createServerFn({ method: "POST" })
     const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
     const payload = { ...data, valid_until: data.valid_until || null };
     if (data.id) {
-      const { id, ...rest } = payload;
-      const { error } = await supabaseAdmin.from("offers").update(rest).eq("id", id);
+      const { id: _id, ...rest } = payload;
+      void _id;
+      const { error } = await supabaseAdmin.from("offers").update(rest).eq("id", data.id);
       if (error) throw new Error(error.message);
     } else {
       const { id: _ignore, ...rest } = payload;
