@@ -80,8 +80,9 @@ export const savePackage = createServerFn({ method: "POST" })
     await requireUnlocked();
     const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
     if (data.id) {
-      const { id, ...rest } = data;
-      const { error } = await supabaseAdmin.from("packages").update(rest).eq("id", id);
+      const { id: _id, ...rest } = data;
+      void _id;
+      const { error } = await supabaseAdmin.from("packages").update(rest).eq("id", data.id);
       if (error) throw new Error(error.message);
     } else {
       const { id: _ignore, ...rest } = data;
