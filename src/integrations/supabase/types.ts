@@ -14,7 +14,90 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      offers: {
+        Row: {
+          active: boolean
+          created_at: string
+          description: string
+          discount: string
+          id: string
+          image_url: string
+          sort_order: number
+          title: string
+          updated_at: string
+          valid_until: string | null
+        }
+        Insert: {
+          active?: boolean
+          created_at?: string
+          description?: string
+          discount?: string
+          id?: string
+          image_url?: string
+          sort_order?: number
+          title: string
+          updated_at?: string
+          valid_until?: string | null
+        }
+        Update: {
+          active?: boolean
+          created_at?: string
+          description?: string
+          discount?: string
+          id?: string
+          image_url?: string
+          sort_order?: number
+          title?: string
+          updated_at?: string
+          valid_until?: string | null
+        }
+        Relationships: []
+      }
+      packages: {
+        Row: {
+          active: boolean
+          blurb: string
+          created_at: string
+          duration: string
+          from_price: number
+          highlights: string[]
+          id: string
+          image_url: string
+          name: string
+          sort_order: number
+          type: string
+          updated_at: string
+        }
+        Insert: {
+          active?: boolean
+          blurb?: string
+          created_at?: string
+          duration?: string
+          from_price?: number
+          highlights?: string[]
+          id?: string
+          image_url?: string
+          name: string
+          sort_order?: number
+          type?: string
+          updated_at?: string
+        }
+        Update: {
+          active?: boolean
+          blurb?: string
+          created_at?: string
+          duration?: string
+          from_price?: number
+          highlights?: string[]
+          id?: string
+          image_url?: string
+          name?: string
+          sort_order?: number
+          type?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
