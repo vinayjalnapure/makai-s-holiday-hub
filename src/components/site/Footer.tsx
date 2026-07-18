@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Phone, Mail, MapPin, Clock, Facebook, Instagram } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, Facebook, Instagram, Lock } from "lucide-react";
 import logo from "@/assets/logo.jpg";
 import { SITE } from "@/lib/site";
 
